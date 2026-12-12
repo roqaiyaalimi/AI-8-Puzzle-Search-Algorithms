@@ -209,9 +209,26 @@ The experimental analysis recorded:
 - Data analysis
 - Technical documentation
 
+
 ## Project Visualisations
 
-Comparative algorithm performance charts will be included here.
+### State Expansion Comparison
+
+<img src="state-expansions.png" width="800">
+
+Comparison of search efficiency across five puzzle difficulties.
+
+### Execution Time Comparison
+
+<img src="execution-time.png" width="800">
+
+Comparison of recorded execution times for Uniform Cost Search, A* Misplaced Tiles and A* Manhattan Distance.
+
+### Maximum Queue Length Comparison
+
+<img src="maximum-queue-length.png" width="800">
+
+Comparison of frontier storage requirements across all three search configurations.
 
 ## Future Enhancements
 
